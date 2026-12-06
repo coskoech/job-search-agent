@@ -1,0 +1,6 @@
+python-docx
+docxtpl
+pypdf
+httpx
+beautifulsoup4
+lxml

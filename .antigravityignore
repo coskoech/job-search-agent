@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+outputs/
+data/
+reference/*.docx
+reference/*.pdf
+templates/*.docx
+templates/*.pdf
+*.tmp
