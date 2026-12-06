@@ -1,0 +1,65 @@
+# Client Anonymization Blocklist
+# Generated from reference/master_cv.md for human review.
+# One client/partner organization name per line.
+# Lines starting with '#' are comments and are ignored by scripts/verify_docx.py.
+# Direct employers (LILT, Future Lab / The Innovation Village Group, Solargen Technologies,
+# Bigen Group, Intellecap / Aavishkaar Group, KPMG, PwC Kenya, Unilever Kenya,
+# Browns Plantations / James Finlay) are intentionally EXCLUDED.
+# Remove any line below if you want that organization's name to remain visible on tailored CVs.
+
+# --- Future Lab Clients & Programme Partners ---
+Insurance Regulatory Authority
+Uganda National Oil Company
+UNOC
+Stanbic Bank Zambia
+Housing Finance Bank Uganda
+Mastercard Foundation
+Mastercard Inc.
+Akello Banker
+Streamline Health
+Axiom Zorn
+Mambo Pay
+Ensibuuko
+gnuGrid CRB
+
+# --- Solargen Technologies Funding & EPC Project Partners ---
+USADF
+Nithio Fund
+GivePower
+Ol Pejeta Conservancy
+WWF
+PARC
+
+# --- Bigen Group & Intellecap Advisory Clients / DFIs ---
+Cresco Group
+GSG Impact
+EAVCA
+FMO
+FSD Africa
+PSI
+Changamka
+Boehringer Ingelheim
+Microclinic Technologies
+Merck
+USAID
+Shell Foundation
+Argidius Foundation
+
+# --- KPMG East Africa & PwC Kenya Advisory Clients ---
+CDC Group
+HCG Hospital
+SGS
+Awash Bank
+Health24
+Mars Wrigley
+CRDB Bank
+Imperial Health Sciences
+Surgipharm
+UNICEF
+Unaitas SACCO
+Samsung Electronics East Africa
+Kenya Petroleum Refineries Limited
+KPRL
+Japan International Cooperation Agency
+JICA
+Bharti Airtel

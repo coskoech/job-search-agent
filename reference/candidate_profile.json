@@ -1,0 +1,81 @@
+{
+  "candidate_name": "Kiprop Cosmas Koech",
+  "credentials": [
+    "MBA (Operations Management)",
+    "BSc Mechanical Engineering (First Class Honours)",
+    "PMP®",
+    "Stanford Seed Transformation Program",
+    "CIPS Level 4 Diploma",
+    "MITx Supply Chain Management (CTL.SC1x & CTL.SC2x)",
+    "IIMBx Business Statistics (I & II)",
+    "Lean Six Sigma Green Belt"
+  ],
+  "seniority_band": "Executive / Senior Leadership (15+ years total experience; 10+ years in senior leadership including C-suite COO, Growth Services Lead, Practice Manager, and Big 4 Management Consultant)",
+  "target_role_families": [
+    "Chief Operations Officer (COO) / Director of Operations / Head of Operations",
+    "General Manager / Country Director / Managing Director",
+    "Director / Head of Strategy, Corporate Development & Business Transformation",
+    "Senior Manager / Head of PMO, Programme Management & Portfolio Governance",
+    "Innovation, Venture Building & Growth Services Lead",
+    "Management Consulting Manager / Principal / Associate Director (Strategy, Operations, Impact & DFI Advisory)",
+    "Head of Supply Chain, Procurement & Operational Excellence",
+    "Programme Director — Digital Public Infrastructure (DPI), FinTech / InsurTech & Financial Inclusion"
+  ],
+  "core_domains": [
+    "Financial Services, Banking, FinTech, InsurTech & Digital Financial Services (DFS)",
+    "Renewable Energy, Off-Grid Solar, Mini-Grids & EPC Project Delivery",
+    "Water & Sanitation (Solar Desalination & RO Treatment Systems)",
+    "Healthcare, eHealth & Pharmaceuticals",
+    "Agriculture, Agro-Processing & Climate-Smart Irrigation",
+    "Digital Public Infrastructure (DPI), Regulatory Sandboxes & Deep-Tech / STEAM Education",
+    "Telecommunications, Oil & Gas, FMCG & Manufacturing",
+    "Impact Investing, Blended Finance & DFI / Public-Sector Advisory"
+  ],
+  "geographies_and_work_modes": {
+    "base_location": "Nairobi, Kenya",
+    "direct_market_experience": [
+      "Kenya",
+      "Uganda",
+      "Ethiopia",
+      "Somalia",
+      "Tanzania",
+      "Malawi",
+      "Zambia",
+      "Ghana"
+    ],
+    "regional_reach": "East Africa, Sub-Saharan Africa, and Pan-African (16-OpCo PMO & 10-country impact investing study)",
+    "preferred_work_modes": [
+      "On-site or Hybrid (Nairobi / East Africa)",
+      "Cross-border Sub-Saharan Africa Matrix",
+      "Remote (Global / Regional)"
+    ]
+  },
+  "languages": [
+    {
+      "language": "English",
+      "proficiency": "Fluent (spoken and written)"
+    },
+    {
+      "language": "Kiswahili",
+      "proficiency": "Native / Fluent (spoken and written)"
+    },
+    {
+      "language": "French",
+      "proficiency": "Beginner"
+    }
+  ],
+  "category2_niches": [
+    "Swahili–English Linguistic QA, Business Domain Evaluation, RLHF & AI Model Dataset Review (ISO 18785 / ISO 17100:2015)",
+    "Corporate Strategy, Operations, P&L & Financial Modelling Domain Evaluation for AI Training & Expert Networks",
+    "Project Management (PMP®), Agile/Scrum, PMO Governance & MEL Framework Advisory",
+    "Supply Chain, Procurement (CIPS Level 4, MITx), Lean Six Sigma & Mechanical Engineering Domain Review",
+    "African FinTech, InsurTech, Digital Public Infrastructure (DPI), Clean Energy & Blended-Finance Consulting / Research"
+  ],
+  "hard_disqualifiers": [
+    "Entry-level, internship, graduate trainee, or junior analyst roles (<7 years experience)",
+    "Pure hands-on software engineering, DevOps, or production ML engineering roles requiring primary coding expertise",
+    "Roles requiring statutory licenses not held in CV (e.g., CPA/ACCA statutory audit sign-off, clinical medical/pharmacy license, LLB/advocate bar admission, or PE professional seal beyond EBK Graduate Engineer)",
+    "Roles strictly requiring fluent/native French, Arabic, or Portuguese as the primary working language",
+    "Location-locked roles outside Africa requiring pre-existing US/EU/UK work authorization with no visa sponsorship or remote option"
+  ]
+}

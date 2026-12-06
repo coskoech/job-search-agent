@@ -1,0 +1,67 @@
+{
+  "templates": [
+    {
+      "filename": "cv_1_pmo.docx",
+      "type": "cv",
+      "style_summary": "Clean executive layout on A4 (0.48-0.58 in margins) using Georgia font, a soft light-blue (#F0F5FA) header card, Deep Navy (#1B365D) and Slate Blue (#2B6CB0) accents, uppercase section headers, a 2-column Core Competencies table, a dedicated Selected Projects highlight table, 2-column role/date strips, and an Education/Certifications table.",
+      "best_for": [
+        "PMO, Programme Management & Portfolio Governance",
+        "Banking, FinTech, InsurTech & Digital Transformation",
+        "Regulatory Sandbox, DPI & Technology Delivery Leadership",
+        "Management Consulting & DFI / Public-Sector Advisory"
+      ],
+      "paired_cover_letter": "cl_1_pmo.docx",
+      "needs_style_normalization": true,
+      "normalization_notes": "Already uses Georgia font throughout and justified body paragraphs; contains right/center-aligned table cells (e.g., date/header cells) that document-tailor must normalize to WD_ALIGN_PARAGRAPH.LEFT on cloned outputs."
+    },
+    {
+      "filename": "cv_2_eabl.docx",
+      "type": "cv",
+      "style_summary": "Bold corporate banner layout on A4 (0.46-0.55 in margins) using Georgia font, solid Deep Navy (#163A5F) top banner and section-title bars with white/ice-blue (#D6E6F5) text, a 3x3 light-blue (#EEF4FA) Core Competencies matrix, 2-column role/date strips, and navy-headed Education and References tables.",
+      "best_for": [
+        "Commercial Innovation, Product Development & Brand Strategy",
+        "FMCG, Consumer Goods & Commercial Growth Leadership",
+        "Corporate Strategy & Market Expansion in Blue-Chip Corporates"
+      ],
+      "paired_cover_letter": "cl_2_eabl.docx",
+      "needs_style_normalization": true,
+      "normalization_notes": "Already uses Georgia font throughout; contains right/center-aligned table cells and a role-specific running header and named-referees table that document-tailor must replace/normalize (left-aligned table cells, updated header, and 'Professional references available upon request.')."
+    },
+    {
+      "filename": "cv_3_gm.docx",
+      "type": "cv",
+      "style_summary": "Streamlined C-suite executive layout on A4 (0.50-0.58 in margins) sharing the soft light-blue (#F0F5FA) header card and Deep Navy (#1B365D) / Slate Blue (#2B6CB0) palette of cv_1_pmo.docx, featuring a 4x2 Commercial & Financial Leadership competency grid and full chronological leadership narrative without a separate project table.",
+      "best_for": [
+        "General Manager, Country Director & Managing Director",
+        "Chief Operations Officer (COO) & Head of Operations",
+        "Corporate Strategy, P&L Turnaround & Business Transformation",
+        "Supply Chain & Multi-Country Operational Leadership"
+      ],
+      "paired_cover_letter": "cl_1_pmo.docx",
+      "needs_style_normalization": true,
+      "normalization_notes": "Already uses Georgia font throughout and justified body paragraphs; contains right/center-aligned table cells (e.g., date/header cells) that document-tailor must normalize to WD_ALIGN_PARAGRAPH.LEFT on cloned outputs."
+    },
+    {
+      "filename": "cl_1_pmo.docx",
+      "type": "cover_letter",
+      "style_summary": "Clean executive cover letter matching cv_1_pmo.docx and cv_3_gm.docx, using Georgia font, a soft light-blue (#F0F5FA) header card with Deep Navy (#1B365D) and Slate Blue (#2B6CB0) accents, left-aligned salutation/subject, and justified body paragraphs.",
+      "best_for": [
+        "Paired cover letter for cv_1_pmo.docx and cv_3_gm.docx",
+        "Executive Operations, General Management, PMO, Banking, Consulting & DFI applications"
+      ],
+      "needs_style_normalization": true,
+      "normalization_notes": "Already uses Georgia font and justified body paragraphs; contains non-left-aligned header table cells that document-tailor must normalize to WD_ALIGN_PARAGRAPH.LEFT on cloned outputs."
+    },
+    {
+      "filename": "cl_2_eabl.docx",
+      "type": "cover_letter",
+      "style_summary": "Bold corporate cover letter matching cv_2_eabl.docx, using Georgia font, a solid Deep Navy (#163A5F) top header banner with ice-blue (#D6E6F5) accents, and a soft-blue (#EEF4FA) accent callout/summary table.",
+      "best_for": [
+        "Paired cover letter for cv_2_eabl.docx",
+        "Commercial Innovation, FMCG, Brand Strategy & Blue-Chip Corporate applications"
+      ],
+      "needs_style_normalization": true,
+      "normalization_notes": "Already uses Georgia font; contains 1 unjustified long paragraph and non-left-aligned table cells that document-tailor must normalize on cloned outputs."
+    }
+  ]
+}
