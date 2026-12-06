@@ -1,35 +1,40 @@
 ---
 name: profile-extractor
-description: One-time (or on CV update) bootstrap that pulls the untouched Master CV .docx from Google Drive into reference/, generates reference/master_cv.md, extracts candidate_profile.json, and builds client_blocklist.txt for human review.
+description: One-time (or on CV/template update) bootstrap that pulls the untouched Master CV .docx and multiple CV/Cover Letter .docx templates from Google Drive, generates reference/master_cv.md, candidate_profile.json, client_blocklist.txt, and templates/template_catalog.json for human review.
 ---
 
 # Profile Extractor Workflow
 
-1. **Fetch Master Files from Google Drive MCP:**
-   - Locate `Job-Search/01_Master_Reference` in Google Drive.
-   - Download the Master CV `.docx` to `reference/master_cv.docx` (do NOT edit or rename the Drive original).
-   - Download the sample CV PDF and Cover Letter PDF templates to `outputs/_bootstrap_templates/` temporarily for layout inspection.
+1. **Inventory Google Drive `Job-Search/01_Master_Reference`:**
+   - List all `.docx` files in `Job-Search/01_Master_Reference` via Google Drive MCP.
+   - Clearly identify which single `.docx` is the detailed Master CV, which 3 `.docx` files are CV templates, and which 2 `.docx` files are Cover Letter templates. If any filename is ambiguous, stop and ask the user to confirm before downloading.
 
-2. **Generate Clean Markdown Mirror:**
+2. **Download Untouched Copies:**
+   - Download the Master CV `.docx` to `reference/master_cv.docx` (never edit the Drive original).
+   - Download the 3 CV templates into `templates/` using clean filenames prefixed with `cv_` (e.g., `templates/cv_1_<short_style>.docx`).
+   - Download the 2 Cover Letter templates into `templates/` using clean filenames prefixed with `cl_` (e.g., `templates/cl_1_<short_style>.docx`).
+   - Keep all `.docx` templates flat inside `templates/` (no subfolders) so `.antigravityignore` excludes them automatically.
+
+3. **Generate Clean Markdown Mirror of Master CV:**
    - Run `.venv/bin/python scripts/extract_master_cv.py --input reference/master_cv.docx --output reference/master_cv.md`.
 
-3. **Build `reference/candidate_profile.json`:**
-   - Read `reference/master_cv.md` completely.
-   - Write valid JSON to `reference/candidate_profile.json` containing:
-     - `seniority_band`: inferred leadership/career level
-     - `target_role_families`: list of target role families derived strictly from verified CV evidence
-     - `core_domains`: industries and functional domains demonstrated
-     - `geographies_and_work_modes`: inferred base regions, cross-border markets, and remote eligibility
-     - `languages`: fluent/native languages
-     - `category2_niches`: consulting, advisory, linguistic QC, and AI-training domain niches supported by the CV (for Micro1, Turing, OpenTrain, and comparable platforms)
-     - `hard_disqualifiers`: clearly misaligned roles (e.g., entry-level internships, statutory licenses not held in CV)
+4. **Inspect Templates & Build `templates/template_catalog.json`:**
+   - Use Python (`python-docx`) to inspect the sections, layout structure, tables, color palette, and existing fonts of all 5 `.docx` templates in `templates/`.
+   - Write `templates/template_catalog.json` with an entry for each template containing:
+     - `filename`: exact filename inside `templates/`
+     - `type`: `"cv"` or `"cover_letter"`
+     - `style_summary`: concise visual/layout description (e.g., minimalist modern, classic corporate, table-accented executive)
+     - `best_for`: target sectors/roles where this layout fits best
+     - `paired_cover_letter` (for CV entries): which of the 2 `cl_*.docx` templates matches it best visually
+     - `needs_style_normalization`: `true` if the template currently contains non-Georgia fonts or non-standard alignments (noting that `document-tailor` will normalize cloned outputs programmatically)
 
-4. **Build `reference/client_blocklist.txt`:**
-   - Extract all specific client organizations named inside project/consulting bullets in `reference/master_cv.md`.
-   - Separate direct employers from advisory clients: include advisory/consulting client names one per line (with a `#` header comment explaining how to edit) so the user can review and confirm which names must always be anonymized.
+5. **Build `reference/candidate_profile.json` and `reference/client_blocklist.txt`:**
+   - Read `reference/master_cv.md` thoroughly.
+   - Write `reference/candidate_profile.json` (`seniority_band`, `target_role_families`, `core_domains`, `geographies_and_work_modes`, `languages`, `category2_niches`, `hard_disqualifiers`).
+   - Write `reference/client_blocklist.txt` listing advisory/consulting client names to anonymize (one per line, keeping direct employers separate).
 
-5. **Initialize SQLite Ledger:**
+6. **Initialize SQLite Ledger:**
    - Run `TZ=Africa/Nairobi .venv/bin/python scripts/tracker.py init`.
 
-6. **Pause for Human Review:**
-   - Show a concise summary of `reference/candidate_profile.json` and `reference/client_blocklist.txt` and ask the user to verify both before locking `reference/`.
+7. **Pause for Human Review:**
+   - Display `reference/candidate_profile.json`, `reference/client_blocklist.txt`, and `templates/template_catalog.json` so the user can review and confirm before locking `reference/` and `templates/`.

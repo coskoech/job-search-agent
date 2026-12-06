@@ -19,7 +19,7 @@
 - **Category 2 — Consulting & AI Training Opportunities:** Scouted daily from Micro1, Turing, OpenTrain, and domain-aligned consulting/AI-training boards derived from `reference/candidate_profile.json`. Highlight in the daily briefing with direct links and relevance notes. NEVER generate a CV or cover letter for Category 2.
 
 ## 4. Mandatory Document Standards (Enforced by `scripts/verify_docx.py`)
-- **Output Format:** Editable Microsoft Word (`.docx`) built from `templates/cv_template.docx` and `templates/cover_letter_template.docx`.
+- **Output Format:** Editable Microsoft Word (`.docx`) built by selecting the best-fit CV template (and its visually paired Cover Letter template, when required) from `templates/` using `templates/template_catalog.json`.
 - **Typography & Alignment:** `Georgia` font throughout. Body paragraphs MUST be **justified**. All table contents MUST be **left-aligned**.
 - **Page Limits:**
   - CV: **Maximum 3 pages** (strictly <= 3 pages).
