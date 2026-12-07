@@ -20,7 +20,7 @@ description: Compiles today's EAT SQLite ledger into a clean HTML Gmail digest s
      - Platform (Micro1, Turing, OpenTrain, etc.), Role/Project Title, direct link, and 1–2 line relevance summary.
 
 3. **Zero-Matches Confirmation:**
-   - If zero qualifying items appear across all four sections today, still send a brief 3-line *"Daily Job Briefing — No New Matches Today"* email confirming the 7:00 AM EAT scan ran cleanly (include count of Gmail alerts checked and Low Fit items filtered out).
+   - If zero qualifying items appear across all four sections today, still send a brief 3-line *"Daily Job Briefing — No New Matches Today"* email confirming the 9:00 AM EAT scan ran cleanly (include count of Gmail alerts checked and Low Fit items filtered out).
 
 4. **Send Briefing via Gmail MCP:**
    - Send to the user's own Gmail address with subject:
